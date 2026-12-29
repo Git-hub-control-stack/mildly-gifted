@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Mildly Gifted</title><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="apple-touch-icon" href="/icon-192.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#140a08"><link rel="preload" href="/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="description" content="Two animals, two canvases, and many ideas to paint! They each paint it their own way, three friends pick a winner, and a victor is crowned.">
+<meta property="og:title" content="The Mildly Gifted"><meta property="og:description" content="Two animals, two canvases, and many ideas to paint! They each paint it their own way, three friends pick a winner, and a victor is crowned."><link rel="canonical" href="https://themildlygifted.com/"><meta property="og:url" content="https://themildlygifted.com/"><meta property="og:type" content="website"><meta property="og:image" content="https://themildlygifted.com/hero-wide.jpg"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "The Mildly Gifted", "url": "https://themildlygifted.com/", "description": "Two animals, two canvases, and many ideas to paint! They each paint it their own way, three friends pick a winner, and a victor is crowned."}</script>
+<script>(function(){var t;try{t=localStorage.getItem("tmgTheme")}catch(e){}document.documentElement.setAttribute("data-theme",t||(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))})();</script><style>
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(/inter-latin.woff2) format("woff2")}
+:root{color-scheme:light;--bg:#fff8ec;--card:#fffdf8;--line:#e6cfae;--ink:#2e1a10;--soft:#6b4e39;--gold:#ffc64d;--edge:#a5610a;
+ --shadow:0 1px 3px rgba(74,42,20,.12);--lift:0 8px 24px rgba(74,42,20,.18)}
+:root[data-theme=dark]{color-scheme:dark;--bg:#140a08;--card:#24130e;--line:#4a2c1f;--ink:#fff3e0;--soft:#dcc3a8;--edge:#ffc64d;
+ --shadow:none;--lift:0 8px 24px rgba(0,0,0,.45)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.125rem/1.6 Inter,"Segoe UI",system-ui,-apple-system,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+.bar{position:sticky;top:0;z-index:5;background:#140a08;color:#fff3e0;border-bottom:1px solid #4a2c1f}
+.bar div{max-width:60rem;margin:0 auto;padding:0 1.25rem;min-height:3.5rem;display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.bar b{font-weight:800;letter-spacing:-.01em}
+.theme{width:2.75rem;height:2.75rem;display:grid;place-items:center;border:1px solid #4a2c1f;border-radius:.6rem;background:none;color:#ffc64d;cursor:pointer}
+.theme:hover{border-color:#ffc64d}
+.theme svg{width:1.35rem;height:1.35rem}
+main{max-width:60rem;margin:0 auto;padding:0 1.25rem 2rem}
+.hero{display:block;background:#140a08}
+.hero img{display:block;width:100%;max-width:1500px;height:auto;margin:0 auto}
+.top{text-align:center;padding-top:1.75rem}
+.lead{font-size:clamp(1.4rem,1.1rem + 1.6vw,2rem);line-height:1.25;font-weight:800;letter-spacing:-.02em;margin:0 auto .6rem;max-width:32ch;text-wrap:balance}
+.sub{max-width:46ch;margin:0 auto 1.25rem;color:var(--soft);text-wrap:balance}
+h1{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);margin:0}
+h2{font-size:1.6rem;line-height:1.25;letter-spacing:-.02em;margin:0 0 .5rem;text-wrap:balance}
+section{margin-top:3rem}
+p{margin:0 0 1rem;text-wrap:pretty}
+.soft{color:var(--soft)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:1rem 0 1.25rem}
+figure{margin:0}
+figure img{display:block;width:100%;height:auto;border-radius:.75rem;border:1px solid var(--line)}
+figcaption{margin-top:.4rem;font-weight:700;text-align:center}
+a{color:inherit}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.25rem;padding:.6rem 1.75rem;border-radius:.75rem;
+ background:var(--gold);color:#2a1503;font-weight:700;text-decoration:none;text-align:center}
+.btn:hover{background:#ffd67c}
+ul{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.75rem}
+.cast{grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr))}
+.cast li{padding:1.1rem .75rem 1rem;border:1px solid var(--line);border-radius:.75rem;background:var(--card);box-shadow:var(--shadow);text-align:center}
+.cast img{display:block;height:7.5rem;max-width:100%;object-fit:contain;margin:0 auto .6rem}
+.cast b,.cast small{display:block;line-height:1.35}
+.cast small{font-size:1rem;color:var(--soft)}
+.follow a{display:flex;align-items:center;gap:1rem;min-height:4.25rem;padding:.7rem 1.1rem;border:1px solid var(--line);
+ border-radius:.75rem;background:var(--card);box-shadow:var(--shadow);text-decoration:none;transition:transform .18s,box-shadow .18s,border-color .18s}
+.follow a:hover{border-color:var(--edge);box-shadow:var(--lift);transform:translateY(-2px)}
+.follow b{display:block;line-height:1.3}
+.follow span{flex:1;min-width:0}
+.follow small{display:block;font-size:1rem;color:var(--soft);line-height:1.35}
+.follow svg{flex:none;width:1.25rem;height:1.25rem;stroke:var(--edge)}
+:focus-visible{outline:3px solid var(--edge);outline-offset:3px}
+.bar :focus-visible{outline-color:#ffc64d}
+footer{width:calc(100% - 2.5rem);max-width:57.5rem;margin:1.5rem auto 0;padding:1.5rem 0 3rem;border-top:1px solid var(--line);color:var(--soft)}
+footer p{max-width:65ch}
+footer a{display:inline-block;padding:.5rem 0;font-weight:600;overflow-wrap:anywhere}
+@media(min-width:40rem){.follow{grid-template-columns:1fr 1fr}.pair{gap:1.25rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}.follow a:hover{transform:none}}
+</style></head><body><div class="bar"><div><b>The Mildly Gifted</b><button class="theme" type="button" hidden></button></div></div>
+<header><picture class="hero"><source media="(min-width:40rem)" srcset="/hero-wide.jpg" width="1500" height="500">
+<img src="/hero-phone.jpg" width="1200" height="393" alt="The Mildly Gifted: the ten animals of the show lined up on a candlelit stage"></picture></header>
+<main><h1>The Mildly Gifted</h1><div class="top"><p class="lead">Two animals, two canvases, and many ideas to paint!</p><p class="sub">They each paint it their own way, three friends pick a winner, and a victor is crowned.</p><a class="btn" href="https://www.youtube.com/@TheMildlyGifted">Find us on YouTube</a></div>
+<section><h2>The first episode: Olive against Yolanda</h2><p>The challenge: the last baby turtle on the beach, racing for the sea as the sun comes up.<br>Whose would you hang up?</p>
+<div class="pair"><figure><img src="/Olive.jpg" width="800" height="800" loading="lazy" alt="Olive's painting: The last baby turtle on the beach, racing for the sea as the sun comes up"><figcaption>Olive</figcaption></figure><figure><img src="/Coral.jpg" width="800" height="800" loading="lazy" alt="Yolanda's painting: The last baby turtle on the beach, racing for the sea as the sun comes up"><figcaption>Yolanda</figcaption></figure></div><p class="soft">The first episode is coming soon.</p></section>
+<section><h2>Meet the ten</h2><ul class="cast"><li><img src="/cast-Coral.png" alt="" loading="lazy"><b>Yolanda</b><small>Red panda</small><small>The bold director</small></li><li><img src="/cast-Olive.png" alt="" loading="lazy"><b>Olive</b><small>Otter</small><small>The hype commentator</small></li><li><img src="/cast-Arthur.png" alt="" loading="lazy"><b>Arthur</b><small>Owl</small><small>The old storyteller</small></li><li><img src="/cast-Nora.png" alt="" loading="lazy"><b>Nora</b><small>Cat</small><small>The curious pattern maker</small></li><li><img src="/cast-Sam.png" alt="" loading="lazy"><b>Sam</b><small>Sloth</small><small>The deadpan dreamer</small></li><li><img src="/cast-Holly.png" alt="" loading="lazy"><b>Holly</b><small>Frog</small><small>The gentle encourager</small></li><li><img src="/cast-Amelia.png" alt="" loading="lazy"><b>Amelia</b><small>Alpaca</small><small>The sassy critic</small></li><li><img src="/cast-Hugo.png" alt="" loading="lazy"><b>Hugo</b><small>Hedgehog</small><small>The minimalist snob</small></li><li><img src="/cast-Teal.png" alt="" loading="lazy"><b>Maximus</b><small>Seal pup</small><small>The playful teaser</small></li><li><img src="/cast-Mustard.png" alt="" loading="lazy"><b>Tony</b><small>Hamster</small><small>The proud classicist with a grudge</small></li></ul></section>
+<section><h2>Follow the show</h2><ul class="follow"><li><a href="https://www.youtube.com/@TheMildlyGifted"><span><b>YouTube</b><small>Full episodes and Shorts</small></span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="https://www.tiktok.com/@the.mildly.gifted"><span><b>TikTok</b><small>Short clips</small></span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="https://www.instagram.com/themildlygifted/"><span><b>Instagram</b><small>Short clips and finished paintings</small></span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="https://www.threads.com/@themildlygifted"><span><b>Threads</b><small>Clips and finished paintings</small></span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="https://x.com/TheMildlyGifted"><span><b>X</b><small>Clips and finished paintings</small></span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="https://bsky.app/profile/themildlygifted.bsky.social"><span><b>Bluesky</b><small>Clips and finished paintings</small></span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="https://www.pinterest.com/themildlygifted/"><span><b>Pinterest</b><small>Every finished painting</small></span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li><a href="https://www.patreon.com/TheMildlyGifted"><span><b>Patreon</b><small>Join free and help the show grow</small></span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li></ul></section></main>
+<footer><p>I built the studio and the tools from scratch, shaped every voice, and gave ten animals personalities, then taught them to paint, bicker and become friends, with AI bringing it all to life.</p>
+<p>Say hello: <a href="mailto:themildlygifted@gmail.com">themildlygifted@gmail.com</a></p><p>This page has no cookies and no trackers.</p></footer><script>(function(){var h=document.documentElement,b=document.querySelector(".theme");
+var SUN='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M4.9 4.9l1.6 1.6M17.5 17.5l1.6 1.6M19.1 4.9l-1.6 1.6M6.5 17.5l-1.6 1.6"/></svg>';
+var MOON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.3 14.6A8.6 8.6 0 0 1 9.4 3.7a8.6 8.6 0 1 0 10.9 10.9z"/></svg>';
+function dark(){return h.getAttribute("data-theme")==="dark"}
+function icon(){b.innerHTML=dark()?SUN:MOON;b.setAttribute("aria-label",dark()?"Switch to light mode":"Switch to dark mode")}
+b.hidden=false;icon();b.addEventListener("click",function(){var n=dark()?"light":"dark";h.setAttribute("data-theme",n);
+try{localStorage.setItem("tmgTheme",n)}catch(e){}icon()})})();</script></body></html>
